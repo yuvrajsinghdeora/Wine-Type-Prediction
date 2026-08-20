@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+skicit-learn
+joblib
+XGBoost
